@@ -1,0 +1,38 @@
+header{
+    background-color: lightskyblue;
+    height: 40px;
+}
+
+body{
+    margin: 0;
+}
+
+main{
+    min-width: 200px;
+    margin: auto;
+    max-width: 700px;
+    width: 50vw;
+    min-height: 100vh;
+}
+
+span,main,#header-container{
+    border: 1px solid;
+}
+
+#header-container{
+    margin: auto;
+    min-width: 200px;
+    max-width: 700px;
+    width: 50vw;
+    height: 40px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img{
+    height: 300px;
+    display: flex;
+    align-items: center;
+
+}
